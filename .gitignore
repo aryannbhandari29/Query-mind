@@ -1,0 +1,65 @@
+# ---- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ---- Node / frontend ------------------------------------------------------
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Lockfiles are intentionally committed (pnpm-lock.yaml, etc.) for
+# reproducible installs. Do not ignore them.
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ---- Environment / secrets ------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---- Runtime data ---------------------------------------------------------
+# SQLite demo database - recreated and re-seeded by app.database.init_db()
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- Vercel ---------------------------------------------------------------
+.vercel/
+
+# ---- IDE ------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# ---- OS -------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
